@@ -166,7 +166,7 @@ the host's address. See the [multiplayer guide](docs/PLAYER-GUIDE.md#multiplayer
 
 This is an early preview. Full campaign coverage, iPhone touch play, sustained
 performance, heat and battery use, physical gyro aiming and real-device netplay
-remain open. Current-engine iPad gameplay also awaits hands-on confirmation.
+remain open.
 
 </details>
 
