@@ -2,6 +2,21 @@
 
 [Back to the README](../README.md) · [Install and build](BUILDING.md)
 
+## Supported game
+
+| Input | Requirement |
+|---|---|
+| Perfect Dark | **USA Rev 1 / v1.1**, 32 MiB |
+| Accepted formats | `.z64`, `.v64`, `.n64`; byte-swapped formats are normalized during import |
+| Normalized ROM MD5 | `e03b088b6ac9e0080440efed07c1e40f` |
+| Other revisions | PAL, Japanese and USA v1.0 are recognized but refused |
+| Optional GoldenEye content | Your own GoldenEye 007 US ROM for GE Plus |
+
+The importer copies your ROM into the app's storage and leaves the original
+file unchanged. Copy cloud files to **On My iPhone/iPad** first if a provider
+cannot supply the file. No ROM, extracted game assets, saves, signing identity
+or provisioning profile is included in this repository or its release downloads.
+
 ## Controls
 
 ### Controller

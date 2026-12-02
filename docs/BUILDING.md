@@ -103,3 +103,18 @@ detailed engineering log is [PROGRESS.md](../PROGRESS.md).
   data and saves remain in `~/Library/Application Support/DarkPad/`.
 
 For release preparation, see [the release checklist](RELEASE-CHECKLIST.md).
+
+## Project map
+
+| Path | Purpose |
+|---|---|
+| [Player guide](PLAYER-GUIDE.md) | Controls, menus, artwork, GoldenEye and multiplayer |
+| [Build guide](BUILDING.md) | Personal IPA/Mac app, signing and development builds |
+| [Mac guide](MACOS.md) | Mac installation, settings parity, controls and storage |
+| [Acceptance record](acceptance.md) | Test evidence and remaining work |
+| [Release checklist](RELEASE-CHECKLIST.md) | PadMint checks and publication order |
+| [`app/ios/`](../app/ios/) | Shared iOS/Mac Catalyst shell, controls, settings and ROM import |
+| [`overlay/patches/`](../overlay/patches/) | Patches applied to the pinned engine |
+| [`padmint.json`](../padmint.json) | PadMint build recipe |
+| [`tests/`](../tests/) | Focused input, networking, texture and save tests |
+| [PROGRESS.md](../PROGRESS.md) | Detailed engineering history |
